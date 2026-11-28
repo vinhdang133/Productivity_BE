@@ -1,0 +1,3 @@
+interface:
+  display_name: "FocusFlow Business Review"
+  short_description: "Review FocusFlow against confirmed business rules"
